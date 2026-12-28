@@ -28,7 +28,13 @@
     "web-vitals": "^2.1.4"
   },
   "overrides": {
-    "websocket-driver": "0.8.3"
+    "websocket-driver": "0.8.3",
+    "css-select@4.3.0": {
+      "domutils": "4.1.0"
+    },
+    "htmlparser2@6.1.0": {
+      "domutils": "4.1.0"
+    }
   },
   "scripts": {
     "start": "react-scripts start",
